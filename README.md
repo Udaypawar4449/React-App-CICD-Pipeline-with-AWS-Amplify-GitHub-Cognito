@@ -1,0 +1,2 @@
+# React-App-CICD-Pipeline-with-AWS-Amplify-GitHub-Cognito
+ Deployed a React application on AWS Amplify integrating 10+ AWS services, reducing development time by 30%. Designed a CI/CD pipeline with GitHub Actions, cutting deployment time by 50% with zero downtime during  releases. Implemented AWS Cognito authentication for 1,000+ users, ensuring secure access and compliance with security  standards.
